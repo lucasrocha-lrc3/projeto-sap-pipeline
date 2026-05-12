@@ -1,0 +1,11 @@
+cliente,produto,valor,data_venda,regiao
+Acme Corp,ERP Suite,1250.50,2026-04-05,Sul
+Beta Ltda,Modulo Financeiro,840.00,2026-04-10,Sudeste
+Gamma SA,Modulo RH,1560.00,2026-04-12,Sul
+Delta Comercio,Relatorio Analitico,430.00,2026-04-15,Nordeste
+Epsilon Eletro,Solucao Mobilidade,2200.00,2026-04-18,Sudeste
+Zeta Farma,Modulo Vendas,980.00,2026-04-21,Centro-Oeste
+Eta Industria,ERP Suite,1340.00,2026-04-22,Sul
+Theta Consultoria,Modulo Estoque,760.00,2026-04-25,Norte
+Iota Logistica,Relatorio Analitico,1110.00,2026-04-27,Sudeste
+Kappa Agro,Modulo RH,650.00,2026-04-28,Centro-Oeste

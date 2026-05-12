@@ -1,0 +1,19 @@
+# Ambiente virtual
+venv/
+
+# Variáveis sensíveis
+.env
+
+# Cache Python
+__pycache__/
+*.pyc
+
+# Logs
+logs/
+
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
+
+# Power BI
+*.pbix
